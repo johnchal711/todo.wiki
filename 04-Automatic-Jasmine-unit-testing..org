@@ -1,5 +1,5 @@
 In this Jasmine unit testing, it was required to add some tests to already written ones.
-The new tests are below:
+The new tests are below:<br>
 *1.  line 62*
  it('should show entries on start-up', function () { 
  the ‘todo’ array should be empty at start.
