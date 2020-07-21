@@ -28,9 +28,9 @@ The model object(function model) it creates a new instance of the model and it c
 **View** <br>
 The View object abstracts away the browser's DOM completely.  It has two simple entry points:<br>
 * bind (takes a todo application event and registers the handler),<br>
-* render (renders the given command with the options).<br>
+* render (renders the given command with the options).<be>
 
-**Storage **<br>
+**Storage**<br>
 The Storage Object it Creates a new client-side storage object and will create an empty collection if no collection already exists.<br>
 
 **Helpers**<br>
