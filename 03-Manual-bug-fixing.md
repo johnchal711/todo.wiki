@@ -1,9 +1,9 @@
 Three bugs were  found during the manual bug fixing and are described below:<br>
 1. Spelling mistake:<br>
 Location: js/controller.js (line 95)<br>
-`Controller.prototype.adddItem = function (title) {`
+`Controller.prototype.adddItem = function (title) {`<br>
 **Fix:**<br>
- `Controller.prototype.addItem = function (title) { `
+ `Controller.prototype.addItem = function (title) { `<br>
 2. Associated label to the input with a class:<br>
 Location: index.html, (line 16)<br>
 `<input class="toggle-all" type="checkbox">`<br>
@@ -21,42 +21,42 @@ Fix:<br>
     `//   newId += charset.charAt(Math.floor(Math.random() * charset.length));`<br>
     `// }`<br>
     `// **************** END EDIT ******************`<br>
-	// If an ID was actually given, find the item and update each property
-		if (id) {
-			for (var i = 0; i < todos.length; i++) {
-				if (todos[i].id === id) {
-					for (var key in updateData) {
-						todos[i][key] = updateData[key];
-					}
-					break;
-				}
-			}
-		localStorage[this._dbName] = JSON.stringify(data);
-			callback.call(this, todos);
-		} else {
-      //  *********** START EDIT****************
-      // - Assign an ID
-      // - Id can be generated in a safer (unique) and faster manner  using new Date().getTime()  
-      var newId = new Date().getTime();
-      // **************** END EDIT ******************
-//  *********** START EDIT****************
-    	// - Redundant var
-    	// var todoId;
-    	// **************** END EDIT ******************
-	for (var i = 0; i < todos.length; i++) {
-			if (todos[i].id == id) {
-	     //*********** START EDIT****************
-        // - Redundant var
-        // todoId = todos[i].id;
-        // **************** END EDIT ******************
-				todos.splice(i, 1);
-			}
-		}
-//  *********** START EDIT****************
-    // - Redundant after moving splice to above for loop
-    // for (var i = 0; i < todos.length; i++) {
-    //   if (todos[i].id == todoId) {
-    //     todos.splice(i, 1);
-    //   }
-    // }
-    // **************** END EDIT ******************
+	`// If an ID was actually given, find the item and update each property`<br>
+		`if (id) {`<br>
+			`for (var i = 0; i < todos.length; i++) {`<br>
+				`if (todos[i].id === id) {`<br>
+					`for (var key in updateData) {`<br>
+						`todos[i][key] = updateData[key];`<br>
+					`}`<br>
+					`break;`<br>
+				`}`<br>
+			`}`<br>
+		`localStorage[this._dbName] = JSON.stringify(data);`<br>
+			`callback.call(this, todos);`<br>
+		`} else {`<br>
+      `//  *********** START EDIT****************`<br>
+      `// - Assign an ID`<br>
+      `// - Id can be generated in a safer (unique) and faster manner  using new Date().getTime()<br>  `
+      `var newId = new Date().getTime();`<br>
+      `// **************** END EDIT ******************`<br>
+`//  *********** START EDIT****************`<br>
+    	`// - Redundant var`<br>
+    	`// var todoId;`<br>
+    	`// **************** END EDIT ******************`<br>
+	`for (var i = 0; i < todos.length; i++) {`<br>
+			`if (todos[i].id == id) {`<br>
+	     `//*********** START EDIT****************`<br>
+        `// - Redundant var`<br>
+        `// todoId = todos[i].id;`<br>
+        `// **************** END EDIT ******************`<br>
+				`todos.splice(i, 1);`<br>
+			`}`<br>
+		`}`<br>
+`//  *********** START EDIT****************`<br>
+    `// - Redundant after moving splice to above for loop`<br>
+    `// for (var i = 0; i < todos.length; i++) {`<br>
+    `//   if (todos[i].id == todoId) {`<br>
+    `//     todos.splice(i, 1);`<br>
+    `//   }`<br>
+    `// }`<br>
+    `// **************** END EDIT ******************`<br>
