@@ -1,17 +1,17 @@
 Three bugs were  found during the manual bug fixing and are described below:<br>
-1. Spelling mistake:<br>
+_**1. Spelling mistake:**_<br>
 Location: js/controller.js (line 95)<br>
 `Controller.prototype.adddItem = function (title) {`<br>
 **Fix:**<br>
  `Controller.prototype.addItem = function (title) { `<br>
-2. Associated label to the input with a class:<br>
+_**2. Associated label to the input with a class:**_<br>
 Location: index.html, (line 16)<br>
 `<input class="toggle-all" type="checkbox">`<br>
 **Fix:**<br>
  `<input class="toggle-all" type="checkbox" id="toggle-all">`<br>
-3.  ID is not unique<br>
+_**3.  ID is not unique.**_<br>
 Location store.js  (line 97)<br>
-Fix:<br>
+**Fix:**<br>
 `	// *********** START EDIT****************`<br>
     `// - Only generate an ID if needed - moved into else block below.`<br>
     `// Generate an ID`<br>
