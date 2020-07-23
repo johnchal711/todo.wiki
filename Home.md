@@ -7,7 +7,7 @@ In the following sections, you will find useful information about the todo app.<
 * [03 File Structure](https://github.com/johnchal711/todo/wiki/03-File-Structure).<br>
 * [04 Manual bug fixing](https://github.com/johnchal711/todo/wiki/04-Manual-bug-fixing).<br>
 * [05 Automatic Jasmine unit testing](https://github.com/johnchal711/todo/wiki/05-Automatic-Jasmine-unit-testing.).<br>
-* [6 Audit a competitor site](https://github.com/johnchal711/todo/wiki/06-Audit-a-competitor-site..)<br>
+* [6 Audit a competitor site](https://github.com/johnchal711/todo/wiki/06-Audit-a-competitor-site.).<br>
 
 
 
