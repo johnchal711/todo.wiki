@@ -14,6 +14,14 @@ GitHub Pages lets you turn GitHub repositories into websites that showcase your 
 The audit reports performed with lighthouse were performed using both devices, desktop, and mobile.<br>
 The performance of the to-do app was done after the comparison of its results to its competitor.<br>
 ### For the desktop devices the results are the following :<br>
+
+| Test Description       | to-do app   | Competitor    |
+| :---                   |    :----:   |          ---: |
+| Overall performance    |    16       |     18        |
+| CPU/Memory Power       |    136      |     118       |
+| Speed Index            |    8.0s     |     18.3s     |
+| First CPU Idl          |    14.1s    |     30,3s     |
+
 * Fast page load, due to the reason that it is implemented using Html, CSS, and javascript technologies.
 * The overall performance for the to-do app was 16 and for the competitor, the site was 18
 * The amount of memory needed is lower than its competitor.
@@ -22,11 +30,19 @@ The performance of the to-do app was done after the comparison of its results to
 * First CPU Idle was found 14.1s and for the competitor was fund 30,3s.
 * The application is of a simple design, without anything heavy or complicated to be load and to cause some sort of malfunction
 ### For the mobile devices the results are the following :<br>
+
+| Test Description       | to-do app   | Competitor    |
+| :---                   |    :----:   |          ---: |
+| Overall performance    |    10       |     19        |
+| CPU/Memory Power       |    131      |     123       |
+| Speed Index            |    9.03s    |     34.6s     |
+| First CPU Idl          |    16.1s    |     44,1s     |
+
 * Fast page load, due to the reason that it is implemented using Html, CSS, and javascript technologies.
 * The overall performance for the to-do app was 10 and for the competitor, the site was 19
 * The amount of memory needed is lower than its competitor.
 * The CPU/Memory Power was fount 131 and for the competitor was 123
-* The Speed Index was found 9.3 s and the competitor 34.6 s.
+* The Speed Index was found 9.3s and the competitor 34.6s.
 * First CPU Idle was found 16.1s and for the competitor was fund 44,1s.
 The application to-do app in its mobile version is following the same principals of the desktop version with a simplicity in design, without anything heavy or complicated to be load and to cause some sort of malfunction.
 ### Audit Conclusion :
