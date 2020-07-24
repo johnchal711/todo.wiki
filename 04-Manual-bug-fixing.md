@@ -11,16 +11,18 @@ Location: index.html, (line 16)<br>
  `<input class="toggle-all" type="checkbox" id="toggle-all">`<br>
 _**3.  ID is not unique.**_<br>
 Location store.js  (line 97)<br>
+
+    // - Only generate an ID if needed - moved into else block below.
+    // Generate an ID
+       var newId = '';
+      var charset = '0123456789';
+          for (var i = 0; i < 6; i++) {
+             newId += charset.charAt(Math.floor(Math.random() * charset.length));
+          }
+   
+
 **Fix:**<br>
-`	// *********** START EDIT****************`<br>
-    `// - Only generate an ID if needed - moved into else block below.`<br>
-    `// Generate an ID`<br>
-    `// var newId = '';`<br>
-    `// var charset = '0123456789';`<br>
-    `// for (var i = 0; i < 6; i++) {`<br>
-    `//   newId += charset.charAt(Math.floor(Math.random() * charset.length));`<br>
-    `// }`<br>
-    `// **************** END EDIT ******************`<br>
+
 	`// If an ID was actually given, find the item and update each property`<br>
 		`if (id) {`<br>
 			`for (var i = 0; i < todos.length; i++) {`<br>
